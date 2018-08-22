@@ -1,6 +1,8 @@
 # Happor, The little PHP Package Repository
 Is a Composer repository generator.
 
+***
+
 ## Step 1
 The first step is to clone it from github
 composer create-project angelitolm/happor --stability=dev --keep-vcs
@@ -13,22 +15,22 @@ Once it is finished we will initialize it so that it creates the configuration f
 We will assign the name and url of our local repository. The URL must have been previously created in a vhost beforehand.
 
 > Example:
-`<VirtualHost *:80>`
-    `ServerAdmin admin@happor.example.com`
-    `ServerName happor.example.com`
-    `ErrorLog /var/log/error-happor.log`
-    `LogLevel warn`
-    `CustomLog /var/log/access-happor.log combined`
-    `DocumentRoot /var/www/html/happor/web`
-    `<Directory /var/www/html/happor/web>`
-       `DirectoryIndex index.html index.php`
-       `Options Indexes FollowSymLinks MultiViews`
-       `AllowOverride all`
-       `Order deny,allow`
-       `Deny from all`
-       `Allow from all`
-    `</Directory>`
-`</VirtualHost>`
+`<VirtualHost *:80>
+    `ServerAdmin admin@happor.example.com
+    `ServerName happor.example.com
+    `ErrorLog /var/log/error-happor.log
+    `LogLevel warn
+    `CustomLog /var/log/access-happor.log combined
+    `DocumentRoot /var/www/html/happor/web
+    `<Directory /var/www/html/happor/web>
+       `DirectoryIndex index.html index.php
+       `Options Indexes FollowSymLinks MultiViews
+       `AllowOverride all
+       `Order deny,allow
+       `Deny from all
+       `Allow from all
+    `</Directory>
+`</VirtualHost>
 
 When initializing it, a file named happor.json has been created with this content:
 
