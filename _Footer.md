@@ -15,22 +15,22 @@ Once it is finished we will initialize it so that it creates the configuration f
 We will assign the name and url of our local repository. The URL must have been previously created in a vhost beforehand.
 
 > Example:
-`<VirtualHost *:80>
-    `ServerAdmin admin@happor.example.com
-    `ServerName happor.example.com
-    `ErrorLog /var/log/error-happor.log
-    `LogLevel warn
-    `CustomLog /var/log/access-happor.log combined
-    `DocumentRoot /var/www/html/happor/web
-    `<Directory /var/www/html/happor/web>
-       `DirectoryIndex index.html index.php
-       `Options Indexes FollowSymLinks MultiViews
-       `AllowOverride all
-       `Order deny,allow
-       `Deny from all
-       `Allow from all
-    `</Directory>
-`</VirtualHost>
+`<VirtualHost *:80>`<br>
+    `ServerAdmin admin@happor.example.com`<br>
+    `ServerName happor.example.com`<br>
+    `ErrorLog /var/log/error-happor.log`<br>
+    `LogLevel warn`<br>
+    `CustomLog /var/log/access-happor.log combined`<br>
+    `DocumentRoot /var/www/html/happor/web`<br>
+    `<Directory /var/www/html/happor/web>`<br>
+       `DirectoryIndex index.html index.php`<br>
+       `Options Indexes FollowSymLinks MultiViews`<br>
+       `AllowOverride all`<br>
+       `Order deny,allow`<br>
+       `Deny from all`<br>
+       `Allow from all`<br>
+    `</Directory>`<br>
+`</VirtualHost>`
 
 When initializing it, a file named happor.json has been created with this content:
 
